@@ -35,6 +35,10 @@ Paste the **instructions** block below plus the raw **input** into a fresh chat
     `youtu.be/`).
   - Remaining links → an `### Extra views` list, each `- [label](url)`, keeping
     the original label text (brackets in labels like `[EHAA_CTR]` stay).
+- **Image folder**: always create the empty folder
+  `public/static/images/<slug>/` (same slug as the filename, without `.mdx`),
+  so `banner.png` can be dragged straight into it. Git ignores empty folders,
+  so it only shows up in a commit once the banner is added.
 
 > Note on the `.mdx` filename: a couple of legacy files were saved with a double
 > extension (`...city-shuttle.mdx.mdx`). Always emit a single `.mdx`.
